@@ -1,0 +1,2 @@
+# No external dependencies — analyzer.py uses only the Python 3 standard library
+# (csv, re, argparse, datetime, pathlib, collections, html).
